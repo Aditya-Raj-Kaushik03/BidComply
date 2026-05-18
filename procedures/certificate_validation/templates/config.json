@@ -1,0 +1,17 @@
+{
+    "iso_9001": {
+        "min_matches": 10,
+        "max_distance": 50,
+        "notes": "ISO 9001 quality management certificate logo"
+    },
+    "iso_banner": {
+        "min_matches": 8,
+        "max_distance": 45,
+        "notes": "ISO banner style logo — smaller feature set expected"
+    },
+    "tnv_logo": {
+        "min_matches": 12,
+        "max_distance": 55,
+        "notes": "TNV certification body logo — higher feature density"
+    }
+}

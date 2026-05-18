@@ -1,0 +1,91 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.so
+*.egg
+eggs/
+exp.py
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+ENV/
+env/
+
+# ── Environment / secrets ──────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+*.key
+*.pem
+
+# ── Local processing artifacts (generated at runtime — never commit) ───────────
+generated/
+uploads/
+storage/
+chroma_db/
+weights/
+sample_output/
+backend/chroma_db/
+push_error.txt
+
+# ── Temporary & backup files ───────────────────────────────────────────────────
+*.bak
+*.tmp
+*.log
+*.sqlite
+*.db
+
+# ── Document / binary files (Word docs, PDFs, images in repo root) ─────────────
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# ── Project design docs (not source code) ─────────────────────────────────────
+assets/
+HighLevel_Technical_Document_BidComply.docx
+BidEvaluation_Solution_Document_V1.0.docx
+
+# ── Frontend / Node noise ──────────────────────────────────────────────────────
+node_modules/
+
+# ── IDE / OS noise ─────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Node
+node_modules/
+
+# Push error log
+push_error.txt
+
+# Output and temp files
+*.csv
+analysis_results.json
+temp/
+
+# B19: secrets
+.env
+*.env
+!.env.example
+.secrets.baseline

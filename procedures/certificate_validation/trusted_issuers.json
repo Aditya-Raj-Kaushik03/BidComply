@@ -1,0 +1,13 @@
+{
+    "trusted_issuers": [
+        "Microsoft",
+        "Google",
+        "Amazon Web Services",
+        "Coursera",
+        "Udemy",
+        "edX",
+        "Harvard University",
+        "Stanford University",
+        "MIT"
+    ]
+}

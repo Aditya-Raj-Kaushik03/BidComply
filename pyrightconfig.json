@@ -1,0 +1,12 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.10",
+  "include": ["app", "main.py"],
+  "exclude": [
+    ".venv",
+    "**/__pycache__",
+    "app/services/comparison_engine/difference_detection/doc_comparison/test_*.py",
+    "app/services/document_processing/translation/test_*.py"
+  ]
+}
